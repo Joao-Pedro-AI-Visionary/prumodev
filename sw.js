@@ -1,4 +1,4 @@
-const CACHE = 'prumodev-v8';
+const CACHE = 'prumodev-v9';
 const CORE = ['/', '/index.html', '/styles.css', '/app.js', '/manifest.webmanifest',
   '/assets/icons/icon-192.png', '/assets/img/prumo.jpg', '/assets/img/avatar.png', '/assets/img/vibeshield.jpg'];
 
