@@ -1,4 +1,4 @@
-const CACHE = 'prumodev-v9';
+const CACHE = 'prumodev-v10';
 const CORE = ['/', '/index.html', '/styles.css', '/app.js', '/manifest.webmanifest',
   '/assets/icons/icon-192.png', '/assets/img/prumo.jpg', '/assets/img/avatar.png', '/assets/img/vibeshield.jpg'];
 
@@ -15,8 +15,11 @@ self.addEventListener('fetch', (e) => {
   if (request.method !== 'GET') return;
   if (request.mode === 'navigate') {
     e.respondWith(fetch(request).then((r) => {
-      const copy = r.clone();
-      caches.open(CACHE).then((c) => c.put('/index.html', copy));
+      // só a página inicial vira a cópia offline (um desvio como /estandarte não pode tomar o lugar dela)
+      if (r.ok && new URL(request.url).pathname === '/') {
+        const copy = r.clone();
+        caches.open(CACHE).then((c) => c.put('/index.html', copy));
+      }
       return r;
     }).catch(() => caches.match('/index.html')));
     return;

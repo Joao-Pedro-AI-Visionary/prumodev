@@ -2,6 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/estandarte", "destination": "https://jogo-prumodev.pages.dev/", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",

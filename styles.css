@@ -102,6 +102,7 @@ h3{font-family:var(--display);margin:.2rem 0 .5rem;letter-spacing:-.01em}
 .card[hidden]{display:none}
 .card img{aspect-ratio:3/2;object-fit:cover;width:100%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 .card:hover img{transform:scale(1.06)}
+.card-capa{display:block;overflow:hidden}
 .card-corpo{padding:1.15rem;position:relative;z-index:1}
 .card-corpo p{color:var(--muted)}
 .mais{margin-top:1.6rem;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;background:var(--panel)}
@@ -151,6 +152,7 @@ footer{border-top:1px solid var(--line);padding:2rem clamp(1rem,4vw,2rem);text-a
   .card:nth-child(1) img{aspect-ratio:auto;height:100%;min-height:340px}
   .card:nth-child(4){grid-column:span 2}
   .card:nth-child(6){grid-column:span 2}
+  .card:nth-child(8),.card:nth-child(9){grid-column:span 2}
 }
 .card{border-top:3px solid var(--acc,var(--yellow))}
 .card::after{content:attr(data-num);position:absolute;z-index:3;top:.7rem;right:.9rem;font-family:var(--mono);font-weight:700;font-size:.8rem;color:#0b0b0b;background:var(--acc,var(--yellow));border-radius:999px;padding:.22rem .6rem}
